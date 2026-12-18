@@ -5,7 +5,7 @@ description = "Hitomi - Vision & Image Generation MCP Server"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "mcp>=1.0.0",
+    "mcp>=1.0.0,<2",
     "httpx>=0.25.0",
     "python-dotenv>=1.0.0",
     "starlette>=0.32.0",
